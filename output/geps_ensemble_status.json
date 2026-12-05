@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-05T01:05:25.557759+00:00",
+  "updated_utc": "2026-12-05T15:47:53.541165+00:00",
   "state": "ready",
   "system": "Canadian GEPS",
   "available_members": 20,
   "forecast_hour": 72,
-  "cycle": "2026-12-04 12 UTC"
+  "cycle": "2026-12-05 00 UTC"
 }
