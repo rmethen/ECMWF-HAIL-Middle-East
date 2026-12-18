@@ -1,16 +1,16 @@
 {
   "model": "NOAA GFS 0.25 degree",
-  "cycle_utc": "2026-12-17T18:00:00Z",
-  "generated_utc": "2026-12-18T01:02:04.610910Z",
+  "cycle_utc": "2026-12-18T06:00:00Z",
+  "generated_utc": "2026-12-18T10:05:41.516086Z",
   "forecast_hours": [
     3,
     6,
     12
   ],
   "valid_utc": {
-    "3": "2026-12-17T21:00:00Z",
-    "6": "2026-12-18T00:00:00Z",
-    "12": "2026-12-18T06:00:00Z"
+    "3": "2026-12-18T09:00:00Z",
+    "6": "2026-12-18T12:00:00Z",
+    "12": "2026-12-18T18:00:00Z"
   },
   "vector_diagnostic": "regional_bounded_helmholtz_potential_wind_250_hpa",
   "vector_caveat": "finite-domain zero-potential boundary approximation; not global",
