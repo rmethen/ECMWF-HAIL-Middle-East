@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-20T04:51:51.241364+00:00",
+  "updated_utc": "2026-12-20T15:14:46.606632+00:00",
   "state": "ready",
   "system": "ECMWF ENS",
   "available_members": 50,
   "target_members": 50,
   "forecast_hour": 72,
-  "cycle_utc": "2026-12-19T18:00:00+00:00"
+  "cycle_utc": "2026-12-20T06:00:00+00:00"
 }
